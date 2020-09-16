@@ -20,7 +20,7 @@
     - [ ] auth
 * [ ] **magx-monitor UI**
 * [ ] **magx svt**
-* [ ] **modules**
+* [ ] **extansions**
     - [ ] Redis sessions cache implementation 
     - [ ] Redis ipcm implementation
     - [ ] MongoDB rooms cache implementation
