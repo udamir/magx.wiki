@@ -1,7 +1,7 @@
 # Magx framework roadmap:
 
 * [ ] **documentation**
-    - [ ] Introduction 
+    - [x] Introduction 
     - [ ] Server API
     - [ ] Client API
     - [ ] Mosx state API
