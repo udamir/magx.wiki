@@ -18,7 +18,13 @@
     - [x] open-world
     - [x] cluster
     - [ ] auth
-* [ ] **magx-monitor UI**
+* [ ] **compressed patch**
+    - [x] mosx schema generation
+    - [x] mosx patch compression/decompression
+    - [ ] mosx snapshot compression/decompression
+    - [ ] magx compressed patch/snapshot support
+    - [ ] magx-client compressed patch/snapshot support
+* [x] **magx-monitor UI**
 * [ ] **magx svt**
 * [ ] **extansions**
     - [ ] Redis sessions cache implementation 
