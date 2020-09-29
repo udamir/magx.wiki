@@ -24,7 +24,12 @@
     - [ ] mosx snapshot compression/decompression
     - [ ] magx compressed patch/snapshot support
     - [ ] magx-client compressed patch/snapshot support
-* [x] **magx-monitor UI**
+* [ ] **magx-monitor UI**
+    - [x] view/inspect rooms
+    - [x] send message/patch
+    - [x] view state public state
+    - [ ] view mosx state as spy
+    - [ ] view mosx state as client
 * [ ] **magx svt**
 * [ ] **extansions**
     - [ ] Redis sessions cache implementation 
