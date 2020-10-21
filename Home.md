@@ -38,4 +38,6 @@
     - [ ] JWT Auth - OAuth2 (google, facebook, basic)
     - [ ] Magx Matchmaker middleware
     - [ ] WebRTC transport
+    - [ ] MatchMaker
+
 
