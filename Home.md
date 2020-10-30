@@ -4,7 +4,7 @@
     - [x] Introduction 
     - [ ] Server API
     - [ ] Client API
-    - [ ] Mosx state API
+    - [x] Mosx state API
     - [ ] Scaling
     - [ ] Customization
 * [ ] **test cases**
@@ -18,12 +18,13 @@
     - [x] open-world
     - [x] cluster
     - [ ] auth
-* [ ] **compressed patch**
-    - [x] mosx schema generation
-    - [x] mosx patch compression/decompression
-    - [ ] mosx snapshot compression/decompression
-    - [ ] magx compressed patch/snapshot support
-    - [ ] magx-client compressed patch/snapshot support
+* [ ] **serialization**
+    - [x] mosx custom serialization support
+    - [x] mosx mpack/light serialization
+    - [x] mosx schema serialization
+    - [x] magx encoded patch support
+    - [x] magx-client mpack/light serialization support
+    - [ ] magx-client schema serialization support
 * [ ] **magx-monitor UI**
     - [x] view/inspect rooms
     - [x] send message/patch
