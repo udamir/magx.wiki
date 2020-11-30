@@ -24,7 +24,7 @@
     - [x] mosx schema serialization
     - [x] magx encoded patch support
     - [x] magx-client mpack/light serialization support
-    - [ ] magx-client schema serialization support
+    - [x] magx-client schema serialization support
 * [ ] **magx-monitor UI**
     - [x] view/inspect rooms
     - [x] send message/patch
