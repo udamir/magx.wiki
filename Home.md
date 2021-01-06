@@ -17,6 +17,7 @@
     - [x] mosx-chat
     - [x] open-world
     - [x] cluster
+    - [x] snake game
     - [ ] auth
 * [ ] **serialization**
     - [x] mosx custom serialization support
@@ -29,7 +30,7 @@
     - [x] view/inspect rooms
     - [x] send message/patch
     - [x] view state public state
-    - [ ] view mosx state as spy
+    - [x] view mosx state as spy
     - [ ] view mosx state as client
 * [ ] **magx svt**
 * [ ] **extansions**
