@@ -17,9 +17,10 @@
     - [x] mosx-chat
     - [x] open-world
     - [x] cluster
+    - [x] pm2
     - [x] snake game
     - [ ] auth
-* [ ] **serialization**
+* [x] **serialization**
     - [x] mosx custom serialization support
     - [x] mosx mpack/light serialization
     - [x] mosx schema serialization
@@ -35,8 +36,8 @@
 * [ ] **magx svt**
 * [ ] **extansions**
     - [ ] Redis sessions cache implementation 
-    - [ ] Redis ipcm implementation
-    - [ ] MongoDB rooms cache implementation
+    - [x] Redis ipcm implementation
+    - [x] MongoDB rooms cache implementation
     - [ ] JWT Auth - OAuth2 (google, facebook, basic)
     - [ ] Magx Matchmaker middleware
     - [ ] WebRTC transport
