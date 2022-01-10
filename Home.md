@@ -1,4 +1,4 @@
-# Magx framework roadmap:
+# Magx framework status:
 
 * [ ] **documentation**
     - [x] Introduction 
