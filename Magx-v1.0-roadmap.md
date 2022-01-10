@@ -10,7 +10,6 @@
 * [ ] @magx/loadBalancer - loadbalancer for rooms
 * [ ] @magx/wsapix - wsapix as transport layer for magx
 * [ ] @magx/lobby - lobby room with watch events
-* [ ] @magx/space - distributed room with meta/events sync
 * [ ] @magx/jsclient - javascript client library for server API
 * [ ] magx - server bundle
 
@@ -21,6 +20,7 @@
 * [ ] examples
 
 # Roadmap
+* [ ] @magx/space - distributed room with meta/events sync
 * [ ] @magx/matchmaker - matchmaker engine
 * [ ] @magx/webRTC - webRTC transport layer
 * [ ] @magx/monitor - web UI for monitor magx rooms
