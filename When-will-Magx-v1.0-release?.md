@@ -15,7 +15,7 @@
 
 ***
 
-* [ ] documentations
+* [ ] documentation
 * [ ] unit-tests
 * [ ] examples
 
