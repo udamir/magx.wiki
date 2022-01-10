@@ -26,5 +26,8 @@
 * [ ] @magx/monitor - web UI for monitor magx rooms
 * [ ] @magx/redis-store-plugin - Redis persistence for room meta-data
 
+***
+* [ ] **magx svt**
+
 
  
