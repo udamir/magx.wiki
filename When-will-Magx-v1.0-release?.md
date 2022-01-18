@@ -6,8 +6,8 @@
 * [x] @magx/mosx-plugin - mosx state management for room
 * [x] @magx/store-plugin - persistence for room meta-data (MongoDb/Redis)
 * [x] @magx/mpack-plugin - messagePack for income/outcome messages
-* [x] @magx/http-server - http server for rooms API
 * [x] @magx/events-plugin - room events (Redis pubsub)
+* [x] @magx/http-server - http server for rooms API
 * [ ] @magx/uws-server - uWS server for rooms API
 * [ ] @magx/loadBalancer - loadbalancer for rooms
 * [ ] @magx/wsapix - wsapix as transport layer for magx
