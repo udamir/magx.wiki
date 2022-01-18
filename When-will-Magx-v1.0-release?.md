@@ -19,15 +19,15 @@
 * [ ] unit-tests
 * [ ] examples
 
+***
+* [ ] **magx svt**
+
 # Roadmap
 * [ ] @magx/space - distributed room with meta/events sync
 * [ ] @magx/matchmaker - matchmaker engine
 * [ ] @magx/webRTC - webRTC transport layer
 * [ ] @magx/monitor - web UI for monitor magx rooms
 * [ ] @magx/redis-store-plugin - Redis persistence for room meta-data
-
-***
-* [ ] **magx svt**
 
 
  
