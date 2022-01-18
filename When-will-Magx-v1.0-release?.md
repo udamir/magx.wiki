@@ -1,11 +1,13 @@
 # Magx 1.0 release backlog:
 
 * [x] @magx/rooms - rooms manager with new API and plugin systems
+* [x] rttl - Realtime transport layer for magx (WS/uWS)
+* [x] mosx - Room state management for magx
 * [x] @magx/mosx-plugin - mosx state management for room
-* [x] @magx/mongo-store-plugin - MongoDb persistence for room meta-data
-* [x] @magx/uws-transport - uWS transport layer for magx
+* [x] @magx/store-plugin - persistence for room meta-data (MongoDb/Redis)
 * [x] @magx/mpack-plugin - messagePack for income/outcome messages
 * [x] @magx/http-server - http server for rooms API
+* [x] @magx/events-plugin - room events (Redis pubsub)
 * [ ] @magx/uws-server - uWS server for rooms API
 * [ ] @magx/loadBalancer - loadbalancer for rooms
 * [ ] @magx/wsapix - wsapix as transport layer for magx
@@ -27,7 +29,6 @@
 * [ ] @magx/matchmaker - matchmaker engine
 * [ ] @magx/webRTC - webRTC transport layer
 * [ ] @magx/monitor - web UI for monitor magx rooms
-* [ ] @magx/redis-store-plugin - Redis persistence for room meta-data
 
 
  
