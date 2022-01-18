@@ -1,6 +1,6 @@
 # Magx 1.0 release backlog:
 
-* [x] @magx/rooms - rooms manager with new API and plugins systems
+* [x] @magx/rooms - rooms manager with new API and plugin systems
 * [x] @magx/mosx-plugin - mosx state management for room
 * [x] @magx/mongo-store-plugin - MongoDb persistence for room meta-data
 * [x] @magx/uws-transport - uWS transport layer for magx
