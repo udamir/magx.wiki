@@ -2,6 +2,7 @@
 
 * [x] @magx/rooms - rooms manager with new API and plugin systems
 * [x] rttl - Realtime transport layer for magx (WS/uWS)
+* [x] node-ipc-rpc - IPC and RPC service for nodes of scalable application
 * [x] mosx - Room state management for magx
 * [x] @magx/mosx-plugin - mosx state management for room
 * [x] @magx/store-plugin - persistence for room meta-data (MongoDb/Redis)
