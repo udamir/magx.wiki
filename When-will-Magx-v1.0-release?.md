@@ -9,11 +9,12 @@
 * [x] @magx/mpack-plugin - messagePack for income/outcome messages
 * [x] @magx/events-plugin - room events (Redis pubsub)
 * [x] @magx/http-server - http server for rooms API
+* [x] @magx/cluster - cluster for rooms
 * [ ] @magx/uws-server - uWS server for rooms API
-* [ ] @magx/cluster - cluster for rooms
 * [ ] @magx/wsapix - wsapix as transport layer for magx
 * [ ] @magx/lobby - lobby room with watch events
 * [ ] @magx/jsclient - javascript client library for server API
+* [ ] @magx/proxy - proxy server for cluster
 * [ ] magx - server bundle
 
 ***
